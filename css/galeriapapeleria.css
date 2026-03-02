@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Times New Roman';
+    font-size: 1.5em; 
+    margin: 0; 
+    background-color: rgba(119, 169, 181, 0.99);
+    min-height: 100vh;
+    width: 100%;
+    justify-content: center;
+}
+h1{
+display:flex;
+flex-wrap: wrap; 
+justify-content: center;
+text-align: center;
+}
+ 
+img{
+    display:flex,center;
+    flex-wrap: wrap; 
+    width: 280px; 
+    height: 302px;
+    object-fit: cover;
+    border-radius: 5%;    
+    margin-bottom: 20px; 
+    justify-content: center;
+    position: center;
+    margin-left: 25px;
+    
+}
